@@ -20,7 +20,24 @@
   margin-top: 8px;
   background: transparent;
 }
-.teaser-controls input { flex: 1; min-width: 60px; accent-color: var(--green); }
+.teaser-controls input {
+  flex: 1; min-width: 60px; height: 44px; margin: 0;
+  appearance: none; -webkit-appearance: none; background: transparent; cursor: pointer;
+}
+.teaser-controls input::-webkit-slider-runnable-track {
+  height: 2px; border: 0;
+  background: linear-gradient(to right, var(--green) var(--progress, 0%), var(--rule) var(--progress, 0%));
+}
+.teaser-controls input::-webkit-slider-thumb {
+  appearance: none; -webkit-appearance: none; width: 10px; height: 10px;
+  margin-top: -4px; border: 0; border-radius: 50%; background: var(--green);
+}
+.teaser-controls input::-moz-range-track { height: 2px; border: 0; background: var(--rule); }
+.teaser-controls input::-moz-range-progress { height: 2px; background: var(--green); }
+.teaser-controls input::-moz-range-thumb { width: 10px; height: 10px; border: 0; border-radius: 50%; background: var(--green); }
+.teaser-controls button { flex: 0 0 44px; width: 44px; padding: 0; display: grid; place-items: center; }
+.teaser-controls button svg { display: block; width: 18px; height: 18px; }
+
 .teaser-controls button { min-height: 44px; border: 0; background: transparent; color: var(--ink); cursor: pointer; }
 .teaser-controls [data-time] { font-variant-numeric: tabular-nums; white-space: nowrap; }
 .teaser-controls button:focus-visible, .teaser-controls input:focus-visible { outline: 2px solid var(--green); outline-offset: 0; }

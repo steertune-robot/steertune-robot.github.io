@@ -291,3 +291,5 @@ body .paper-header h1 {font-size:var(--type-title);}
 @media(max-width:600px) {
  :root {--type-section:1.666667rem; --type-subheading:1.222222rem;}
 }
+
+body .teaser-controls :is(button,input,span) {font-family:var(--serif); font-size:var(--type-compact);}

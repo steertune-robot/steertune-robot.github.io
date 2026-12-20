@@ -12,3 +12,20 @@
   outline: 2px solid var(--green);
   outline-offset: 4px;
 }
+
+.teaser-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 8px;
+  background: transparent;
+}
+.teaser-controls input { flex: 1; min-width: 60px; accent-color: var(--green); }
+.teaser-controls button { min-height: 44px; border: 0; background: transparent; color: var(--ink); cursor: pointer; }
+.teaser-controls [data-time] { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.teaser-controls button:focus-visible, .teaser-controls input:focus-visible { outline: 2px solid var(--green); outline-offset: 0; }
+@media (max-width: 600px) {
+  .teaser-controls { gap: 8px; flex-wrap: wrap; }
+  .teaser-controls input { min-width: calc(100% - 60px); }
+  .teaser-controls [data-time] { margin-right: auto; }
+}

@@ -1,17 +1,17 @@
 {
   "source": {
-    "filename": "icra-copy(5).mp4",
-    "sha256": "fe7efee6dbe08da31c0cf3b547c99ac33dd553b7ddca6d45783885926bef29bf",
-    "duration_seconds": 165.566667,
+    "filename": "steertuning-teaser-1080p-v3.mp4",
+    "sha256": "0b96e0869b1b80d61f2c018ac63786ccdbad1cf1d7dd83a16b7e45464363c8a3",
+    "duration_seconds": 127.5,
     "dimensions": [
-      3840,
-      2160
+      1920,
+      1080
     ],
-    "video_codec": "HEVC",
+    "video_codec": "H.264",
     "audio_codec": "AAC"
   },
   "video": {
-    "file": "steertuning-teaser-20261009.mp4",
+    "file": "steertuning-teaser-1080p-v3.mp4",
     "dimensions": [
       1920,
       1080
@@ -19,17 +19,17 @@
     "video_codec": "H.264",
     "pixel_format": "yuv420p",
     "playback_speed": 1,
-    "audio": "original AAC, copied without re-encoding",
+    "audio": "Original AAC preserved",
     "edit": "complete source, no cuts, crops, or retiming",
-    "encoding": "libx264, preset medium, CRF 22, fast-start MP4",
-    "sha256": "ebc8dd1b0defe6510cc019f6d3148230511abd10b2056792ca7a74ea1fea8843",
-    "duration_seconds": 165.566667,
-    "bytes": 53967646
+    "encoding": "User-supplied MP4 copied byte-for-byte",
+    "sha256": "0b96e0869b1b80d61f2c018ac63786ccdbad1cf1d7dd83a16b7e45464363c8a3",
+    "duration_seconds": 127.5,
+    "bytes": 22568183
   },
   "poster": {
-    "file": "poster-20261009.jpg",
+    "file": "poster-1080p-v3.jpg",
     "source_timestamp_seconds": 8,
-    "sha256": "71f14fc99ebd71f2674d1ad3b53872eb4294e412f1b79ba5121a7af031b792cb"
+    "sha256": "2bb20222f2d47659d77cf66ba51c7d31795874e75e645e8d167b9b7ad5521cf2"
   },
   "playback": {
     "initially_muted": true,

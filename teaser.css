@@ -5,7 +5,7 @@
   aspect-ratio: 16 / 9;
   object-fit: contain;
   background: var(--paper);
-  border: 1px solid var(--rule);
+  border: 0;
 }
 
 .teaser-video:focus-visible {
